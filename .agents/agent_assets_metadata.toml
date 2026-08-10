@@ -1,0 +1,9 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "OpAeaDdIwzozPheX13ma0"
+uri = "file://.agents/outputs/IITD-aspirantos-study-os-source.zip"
+type = "unspecified"
+title = "IITD Aspirantos Study OS Source Code"
+description = "Complete Vercel-ready source archive, including the app source, workspace configuration, Firebase rules, Vercel configuration, and lockfile. Generated dependencies and build output are excluded."
