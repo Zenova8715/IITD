@@ -1,0 +1,1 @@
+- [Vercel install reliability](vercel-install.md) — override the outdated transitive tar dependency pulled by the Vercel CLI for clean installs.
