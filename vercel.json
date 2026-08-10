@@ -1,0 +1,12 @@
+{
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm --filter @workspace/aspirantos-study-os run build",
+  "outputDirectory": "artifacts/aspirantos-study-os/dist/public",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/((?!assets/|favicon.svg|robots.txt).*)",
+      "destination": "/"
+    }
+  ]
+}

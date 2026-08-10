@@ -75,6 +75,9 @@ onlyBuiltDependencies:
   - unrs-resolver
 
 overrides:
+  # Vercel CLI pulls an older tar release through @vercel/fun; use the current
+  # maintained release so clean installs are accepted by the package firewall.
+  "@vercel/fun>tar": "7.5.22"
   # replit uses linux-x64 only, we can exclude all other platforms
   "esbuild>@esbuild/darwin-arm64": "-"
   "esbuild>@esbuild/darwin-x64": "-"

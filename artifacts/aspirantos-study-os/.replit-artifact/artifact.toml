@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Aspirantos Study OS"
+description = "A focused study operating system for organizing exams, tasks, revision plans, and academic progress in one calm workspace."
+version = "1.0.0"
+id = "artifacts/aspirantos-study-os"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25642
+
+[services.development]
+run = "pnpm --filter @workspace/aspirantos-study-os run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/aspirantos-study-os", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/aspirantos-study-os/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25642"
+BASE_PATH = "/"
